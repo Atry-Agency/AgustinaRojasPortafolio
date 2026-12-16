@@ -1,0 +1,27 @@
+export const email='agustinarojas1106@gmail.com'
+export const areas=[
+['Estrategia de marketing','Investigo el mercado y la competencia para definir objetivos, posicionamiento y un plan de campaña.'],
+['Dirección creativa','Desarrollo conceptos, guiones y referencias visuales. Acompaño la producción para que cada pieza cuente la misma historia.'],
+['Liderazgo en Bright Concept','Coordino a profesionales de community management, diseño gráfico y producción audiovisual. Defino prioridades, distribuyo responsabilidades y reviso los entregables con cada equipo.'],
+['Gestión de proyectos','Organizo tiempos y recursos, planifico el calendario editorial y doy seguimiento a los resultados para ajustar la comunicación.']]
+export const jobs=[['Actualidad','Bright Concept','Liderazgo de equipo de marketing, gestión de proyectos y redes sociales.'],['Feb. 2023 – Ene. 2025','La Casa de la Milanesa','Community Manager · Estrategias de comunicación digital y coordinación de acciones de marketing.'],['Abr. 2022 – Ene. 2025','Dixcar Ideas, Bordados y Más','Community Manager y Vendedora Senior · Plan de marketing, contenidos, redes y atención al cliente.']]
+export const study=[['2026 – Actualidad','Universidad Internacional de La Rioja','Máster Universitario en Dirección de Marketing'],['2022 – 2026','Universidad del Istmo','Licenciatura en Mercadeo y Publicidad'],['Certificaciones','Power BI · Inglés Senior 5 B2 · Informática aplicada','Español nativo e inglés intermedio.']]
+export const steps=[
+ ['Brief','¿Qué lugar ocupa Malerick en la cena?','El encargo era darle protagonismo al jamón picnic en la Navidad panameña. Mi punto de partida fue decidir en qué momento de la celebración tenía sentido mostrarlo.'],
+ ['Investigación','La Navidad empieza en la cocina.','Busqué referencias de recetas y reuniones familiares. Me interesaba ese momento previo a la cena, cuando alguien prepara el plato que todos esperan.'],
+ ['Estrategia','Una historia, tres formas de contarla.','Le di una función a cada pieza. La receta enseña a prepararlo, la escena familiar conecta con la tradición y la fotografía permite reconocer el producto.'],
+ ['Concepto','Del horno a la mesa.','Escribí el guion alrededor de tres acciones. Preparar el jamón, servir la primera porción y compartirla. Así, el producto acompaña la historia de principio a fin.'],
+ ['Producción','La primera rebanada se filma una sola vez.','Para conservar la continuidad, el plato entero tiene que aparecer antes del corte. Organicé el orden de las tomas, los ingredientes y la utilería para el equipo audiovisual.'],
+ ['Impacto','¿Qué queda después de ver la pieza?','Evaluaría cada formato según su objetivo. ¿La receta se guarda? ¿La escena se comparte? Y, sobre todo, ¿la gente recuerda que el jamón era de Malerick?']]
+export const cases=[
+{brand:'Malerick',title:'Navidad',category:'Agencia',role:'Concepto y planificación audiovisual',sections:[['El desafío','Conectar el jamón picnic de Malerick con las tradiciones familiares panameñas y darle protagonismo durante la temporada navideña.'],['Estrategia','Combinar contenido gastronómico, emocional y comercial alrededor de una misma celebración.'],['Concepto creativo','Contar la Navidad desde la preparación de una receta hasta el encuentro familiar, alternando escenas compartidas con tomas del producto.'],['Mi participación','Desarrollé las ideas y los guiones. Seleccioné referencias, definí tomas y organicé el orden de grabación, los ingredientes y la utilería.'],['Equipo','Propuesta de diciembre de 2026 desarrollada por Bright Concept para Malerick. Coordinación creativa con el equipo de producción de la agencia.']]},
+{brand:'Malerick',title:'Pide Malerick',category:'Agencia',role:'Estrategia de marca',sections:[['Objetivo','Reforzar el reconocimiento de Malerick en el momento de compra.'],['Mi participación','Estrategia de reconocimiento de marca y comunicación en puntos de venta. Proyecto de Bright Concept para Malerick.']]},
+{brand:'iAcademy',title:'Comunicación digital',category:'Agencia',role:'Planificación y coordinación creativa',sections:[['Enfoque','Contenido educativo para canales digitales.'],['Mi participación','Planificación de contenidos, estrategia y coordinación creativa junto al equipo de Bright Concept.']]},
+{brand:'Manos de Algodón',title:'Contenido de marca',category:'Agencia',role:'Planificación editorial',sections:[['Enfoque','Comunicación de productos y contenido interactivo.'],['Mi participación','Planificación editorial y desarrollo de contenido de marca en Bright Concept.']]},
+...jobs.slice(1).map(([date,brand,role])=>({brand,title:'Comunicación digital',category:'Experiencia previa',role:role.split(' · ')[0],sections:[[date,role]]}))]
+
+cases.push({brand:'ATRY Agency',title:'Identidad y marketing',category:'Marca',role:'Diseño y dirección de marketing',sections:[
+ ['Una identidad para la agencia','¿Cómo hacer reconocible a ATRY desde el primer contacto? Mi trabajo reúne el diseño de la marca y la forma en que presentamos sus servicios digitales.'],
+ ['Dirección visual','Me encargo de la identidad visual y del diseño de las piezas de ATRY Agency. Defino cómo conviven la marca, el color y la tipografía en cada formato.'],
+ ['Marketing','Llevo el marketing de la agencia. Decido qué comunicar, a quién le hablamos y cómo explicar los servicios desde las necesidades de cada cliente.'],
+ ['Del mensaje a la pieza','Trabajo el texto y la composición en conjunto. La idea principal guía la jerarquía visual y el siguiente paso que proponemos a quien nos lee.']]})
