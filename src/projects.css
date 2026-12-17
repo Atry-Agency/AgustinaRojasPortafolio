@@ -1,0 +1,86 @@
+#proyectos h2 em:after{display:none}
+#proyectos #filters{gap:clamp(14px,2.7vw,46px);margin:38px 0 24px}
+#proyectos #filters button{background:none;color:var(--ink);border:0;border-radius:0;padding:9px 0;opacity:.68;border-bottom:2px solid transparent}
+#proyectos #filters button[aria-pressed=true]{opacity:1;border-color:currentColor;font-weight:550}
+#proyectos #cases button{position:relative;grid-template-columns:8% 48% 1fr 40px;gap:0;padding:clamp(23px,2.5vw,42px) 1.5%;background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 14%,transparent),transparent);background-repeat:no-repeat;background-size:0 100%;filter:none;transition:background-size .5s}
+#proyectos #cases button:before{content:'';position:absolute;left:0;top:24%;height:52%;width:4px;background:var(--accent);transition:transform .45s}
+#proyectos #cases button:is(:hover,:focus-visible,:active){background-size:100% 100%}
+#cases button:is(:hover,:focus-visible):before{transform:scaleY(1.5)}
+#cases .client{font:550 clamp(24px,2.55vw,46px)/1.12 Geist;letter-spacing:-.055em;padding-right:16px}
+#cases .client div{font:400 15px/1.4 Geist;letter-spacing:-.012em;margin-top:8px;opacity:.74}
+#cases .discipline{font:450 15px/1.45 Geist;max-width:20ch}
+#cases .icon{justify-self:end}
+#cases .agencySymbol{position:absolute;width:60px;right:9%;display:block}
+#cases button:last-child{border-bottom:var(--line)}
+#case{border-radius:18px;width:min(90vw,880px);background:var(--paper);animation:none}
+#case[open]{animation:caseIn .38s ease-out}
+@keyframes caseIn{from{opacity:0;transform:translateY(15px)}}
+#case article{padding:0}
+#case .close{color:#171717}
+.caseTop{background:var(--accent);color:#191817;padding:42px 7% 36px}
+.caseMeta{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding-right:35px}
+#case h2{font:600 clamp(38px,5vw,76px)/1.02 Geist;letter-spacing:-.07em;margin:36px 0 14px;text-wrap:balance}
+.caseRole{font-size:15px;line-height:1.45}
+.caseCopy{padding:4% 7% 6%}
+#case h3{font:normal clamp(36px,4.4vw,66px)/1.01 Instrument;letter-spacing:-.03em;margin:12px 0 36px;text-wrap:balance}
+.caseNote{display:grid;grid-template-columns:29% 1fr;gap:4%;border-top:var(--line);padding:23px 0}
+.caseNote strong{font-size:15px;font-weight:560}
+#case .caseNote p{opacity:1;transform:none;margin:0;max-width:none;padding:0;font-size:16px;line-height:1.55;text-wrap:pretty}
+.caseEnd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center;border-top:var(--line);padding-top:26px;font-size:14px;font-weight:550}
+.caseEnd button{display:flex;align-items:center;gap:12px;text-align:left;margin-left:auto}
+.caseEnd a{text-decoration:underline;text-underline-offset:4px}
+.brandSample{margin-bottom:26px;background:#111b25;text-align:center}
+.brandSample img{width:60%;vertical-align:middle}
+@media(max-width:1000px){#cases .agencySymbol{right:7%;width:42px}#cases .discipline{max-width:15ch}}
+@media(max-width:730px){
+ #proyectos #filters{gap:4px 19px;margin:18px 0}
+ #proyectos #filters button{font-size:13px}
+ #proyectos #cases button{grid-template-columns:12% 1fr 26px;padding:22px 0 22px 14px}
+ #cases .client{font-size:clamp(20px,5.8vw,28px)}
+ #cases .client div{font-size:14px;margin-top:5px}
+ #cases .discipline{display:none}
+ #cases .agencySymbol{right:10%;width:36px}
+ #case{width:94vw;max-height:90dvh}
+ .caseTop{padding:32px 6% 24px}
+ .caseCopy{padding:18px 6% 28px}
+ .caseNote{display:block;padding:18px 0}
+ #case .caseNote p{margin-top:7px;font-size:15px}
+ #case h3{margin-bottom:24px}
+}
+#case .caseTop{color:var(--case-ink)}
+#revista .pages button[aria-pressed=true]{color:#171717}
+#board .campaign.academy{background:linear-gradient(135deg,#ff91a7,var(--accent) 62%,#ffb339);color:#171717}
+#board .academy:after{background:radial-gradient(ellipse at 80% 20%,#ff91a780,transparent 65%);transform:translateY(var(--rise)) rotate(var(--angle));transition:transform 1s}
+#board .academy .campaignBrand{font:600 clamp(22px,2.6vw,42px) Geist;letter-spacing:-.055em}
+#board .academy .campaignBrand span{letter-spacing:.1em}
+#board .academy .caption strong{font-size:clamp(34px,5.6vw,97px)}
+#board .chapters button[aria-pressed=true]{color:var(--ink)}
+#proyectos #cases button[data-case]{filter:grayscale(1);background-size:0 100%;transition:filter .35s,background-size .45s}
+#proyectos #cases button[data-case]:is(:focus-visible,:active){filter:none;background-size:100% 100%}
+@media(hover:hover) and (pointer:fine){
+ #proyectos #cases button[data-case]:hover{filter:none;background-size:100% 100%}
+}
+main #revista{padding-inline:0;overflow-x:clip}
+#revista .mast{padding-inline:var(--pad);margin-bottom:clamp(24px,3vw,50px)}
+#revista .book{overflow:visible;scroll-margin-top:12px}
+#revista .turnLayer{perspective:clamp(1450px,205vw,4000px)}
+#revista .book:has(.turnLayer){z-index:2}
+#revista .pages{margin-top:clamp(28px,4vw,64px)}
+.expandNote{display:none}
+@media(max-width:730px){
+ #revista:not(.reading) .spread{display:flex}
+ #revista:not(.reading) .book :is(.coverStory,.column){width:50%;padding:clamp(12px,4vw,26px);gap:18px;min-width:0}
+ #revista:not(.reading) .leaf{width:50%}
+ #revista:not(.reading) .forward{left:50%}
+ #revista:not(.reading) .coverStory{background-image:linear-gradient(90deg,transparent 90%,#0002)}
+ #revista:not(.reading) .column{background-image:linear-gradient(90deg,#0001,transparent 8%)}
+ #revista:not(.reading) .coverStory h3{font-size:9.1vw;overflow-wrap:anywhere}
+ #revista:not(.reading) .column p{font-size:clamp(13px,3.5vw,17px);line-height:1.45}
+ #revista:not(.reading) .column p:first-child{font-size:clamp(21px,5.6vw,32px);line-height:1.06}
+ #revista:not(.reading) .column div{padding-left:9px;border-left-width:2px}
+ #revista:not(.reading) .column blockquote{font-size:clamp(18px,4.9vw,25px)}
+ #revista:not(.reading) .column button{display:flex;align-items:center;justify-content:space-between;text-align:left;font-size:12px}
+ #revista:not(.reading) .column button svg{flex:none;width:17px}
+ #revista:not(.reading) .book small,#revista:not(.reading) .coverStory span{font-size:9px;letter-spacing:.06em}
+ #revista .expandNote{display:block;margin:10px auto 0;padding:10px 18px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+}

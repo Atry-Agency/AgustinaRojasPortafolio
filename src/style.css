@@ -36,15 +36,13 @@ h1,h2,h3,h4,p{margin:0;font-weight:400}
 h1,h2,h3,#cases span{font-family:Instrument,Georgia,serif;letter-spacing:-.04em}
 h1{font-size:clamp(94px,10.6vw,176px);line-height:.9;margin:36px 0 30px}
 em{position:relative;white-space:nowrap}
-em:after{content:'';position:absolute;inset:6% -5% -1%;border:2px solid var(--red);border-radius:50%;transform:rotate(-6deg);clip-path:inset(0 100% 0 0);transition:clip-path .55s;pointer-events:none}
-em:hover:after,em:active:after{clip-path:inset(0)}
 p{max-width:54ch;color:#46433f;line-height:1.6}
 .intro p{max-width:23em;font-size:clamp(18px,1.48vw,24px);line-height:1.38;letter-spacing:-.03em;margin-bottom:32px}
 section:not(.hero),footer{padding:clamp(80px,9vw,165px) var(--pad);border-top:var(--line)}
 .block,.story{display:grid;grid-template-columns:32% 1fr}
 .label{margin:12px 0 40px}
-h2{font-size:clamp(60px,7.6vw,134px);line-height:1.02;margin-bottom:42px;clip-path:inset(-20% -10% 110%);transition:clip-path 1s}
-h2.seen,dialog h2{clip-path:inset(-20% -10% -30%)}
+h2{font-size:clamp(60px,7.6vw,134px);line-height:1.02;margin-bottom:42px}
+h2{clip-path:none}
 .lead,h4{font-size:clamp(22px,2vw,34px);line-height:1.25;letter-spacing:-.04em;margin-bottom:16px}
 #areas,#jobs,#study{margin:45px 0}
 details,article:not(#steps article,dialog article){border-top:var(--line);padding:24px 0}
@@ -124,7 +122,7 @@ summary .icon{float:right}details[open] summary .icon{transform:rotate(135deg)}
 .hero:has(:is(.pill,#heroAsk,h1):hover) .art,.art:hover,.hero:focus-within .art,.hero:active .art{filter:none}
 .intro{width:fit-content;max-width:50%}
 h1{font:680 clamp(84px,9.25vw,162px)/.92 Geist,sans-serif;letter-spacing:-.085em;margin:32px 0}
-h1 em{font-style:normal}h1 em:after{border-radius:55%;inset:90% 0 5%}
+h1 em{font-style:normal}
 .eyebrow i{display:none}
 .intro p{max-width:21em}
 #heroAsk{position:absolute;bottom:11%;right:var(--pad);width:clamp(310px,26vw,420px);display:grid;grid-template-columns:46px 1fr 40px;align-items:center;gap:0 12px;text-align:left;background:#ffffffbd;backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);border:1px solid #fff;border-radius:30px;padding:22px;box-shadow:0 20px 55px #25130519;transition:.5s}
@@ -186,14 +184,8 @@ header,section:not(.hero),footer,.end,.visual{border:none}
 #heroAsk .icon{justify-self:end}
 @media(max-width:900px){.block{grid-template-columns:100%}}
 @media(max-width:730px){.art{margin:-3vw -14vw -28vw}.art svg{overflow:hidden}#heroAsk{margin-inline:0;max-width:100%}#cases button .bloom{right:9%}.label{margin:0 0 24px}.visual{height:32svh}.visual canvas{object-position:left center}.visual b{left:auto;right:0}}
-h1 em:after{display:none}
 @media(max-width:730px){.art{mask-image:linear-gradient(#000 72%,transparent 100%);-webkit-mask-image:linear-gradient(#000 72%,transparent 100%)}}
 .logo svg{width:76px}
-.logo.draw path{stroke-dasharray:1;stroke-dashoffset:1;animation:writeMark .75s cubic-bezier(.55,0,.2,1) forwards}
-.logo.draw path:nth-child(2){animation-delay:.52s;animation-duration:.34s}
-.logo.draw path:nth-child(3){animation-delay:.76s}
-.logo.draw path:nth-child(4){animation-delay:1.32s;animation-duration:.37s}
-.logo.draw circle{transform-box:fill-box;transform-origin:center;animation:finish .65s 1.56s both}
 @keyframes writeMark{to{stroke-dashoffset:0}}
 @keyframes finish{0%{transform:translateY(-12px) scale(0)}60%{transform:scale(1.45)}100%{transform:none}}
 .still .logo.draw path{stroke-dashoffset:0}
@@ -277,6 +269,7 @@ dialog h4.reveal:before{margin:0;flex:none}
 /* Trazo de marcador en los títulos de campaña */
 #cases em{width:fit-content;max-width:100%;isolation:isolate;line-height:1.4}
 #cases em::after{
+  content:'';position:absolute;pointer-events:none;
   inset:auto -.22em -.06em -.16em;height:.58em;
   border:0;border-radius:0;background:var(--petal);opacity:.76;z-index:-1;
   transform:rotate(-1.25deg);
@@ -331,12 +324,12 @@ header{gap:12px}header nav{margin-inline:auto}header .pill{margin-left:0}
 header #nav.open{position:absolute;inset:85% 0 auto auto;background:var(--paper);display:grid;width:min(330px,100%);padding:28px;gap:18px;box-shadow:0 20px 50px #19110426;border-radius:24px;animation:lift .35s;font:500 21px Geist}
 .availability,.social,.social a{display:flex;align-items:center;gap:9px}
 .availability{font-size:13px;width:fit-content;padding:8px 14px;border-radius:30px;border:var(--line)}
-.availability i{background:#1aba68;width:9px;height:9px;border-radius:50%;box-shadow:0 0 0 4px #18bc6815}
+.availability i{background:#ff4b33;width:9px;height:9px;border-radius:50%;box-shadow:0 0 0 4px #ff4b331a}
 .specialty{font-weight:550;letter-spacing:-.03em;font-size:clamp(15px,1.4vw,23px);margin-bottom:10px}
 .social{margin-top:24px;gap:24px;font-size:14px}.social a:hover .icon{transform:rotate(-12deg)}
 .hero{padding-top:38px;padding-bottom:86px;min-height:max(745px,calc(100svh - 94px))}
 .night{--paper:#171719;--ink:#f6f4ef;--line:1px solid #ffffff33;color-scheme:dark}
-.night .logo svg{stroke:#fff}.night p{color:#ccc8c4}.night #metodo,.night .visual{background:#212124}
+.night .logo svg{stroke:none}.night p{color:#ccc8c4}.night #metodo,.night .visual{background:#212124}
 .night #heroAsk,.night #ask,.night #assistant,.night .close,.night #contacto,.night #contacto p,.night .areaIcon,.night input{color:#171717}
 .wave path{fill:var(--paper)}.night #cases button{border-color:#ffffff2b}
 .night .dark,.night #filters button[aria-pressed=true]{background:white;color:#191919}
@@ -483,3 +476,39 @@ header .logo{margin-right:auto}
 @media(min-width:731px) and (max-width:980px){.hero .art{right:-4%;width:69vw;top:54%}}
 @media(max-width:730px){.hero .art{width:103vw;margin:0 -7.5vw -22vw;mask-image:linear-gradient(#000 84%,transparent);-webkit-mask-image:linear-gradient(#000 84%,transparent)}}
 @media(prefers-reduced-motion:reduce){.hero .art{animation:none}}
+@media(max-width:730px),(pointer:coarse) and (max-width:1100px){
+ #assistant:not([hidden]){
+  --gap:max(8px,env(safe-area-inset-bottom));
+  position:fixed;bottom:calc(var(--lift,0px) + var(--gap));right:3vw;
+  width:min(94vw,430px);height:min(510px,calc(var(--visible,100dvh) - var(--gap) - max(12px,env(safe-area-inset-top))));
+  max-height:none;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;
+  padding:16px;overflow:hidden;border-radius:24px;animation:none;z-index:20;
+ }
+ #assistant .close{position:absolute;right:14px;top:14px}
+ #assistant strong{padding-right:46px}
+ #assistant [role=log]{min-height:0;max-height:none;overflow-y:auto;overscroll-behavior:contain;margin-top:10px}
+ #assistant #suggest{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:8px 0 12px}
+ #assistant #suggest button{white-space:nowrap;flex:none}
+ #assistant input{font-size:16px;min-width:0}
+ #assistant.short #suggest{display:none}
+ #assistant.short:not([hidden]){grid-template-rows:auto minmax(0,1fr) auto;padding:10px 14px}
+ #assistant.short .close{top:9px}
+ #assistant.short input{padding-block:6px}
+}
+header .logo svg{overflow:visible;width:61px;height:auto;stroke:none}
+.logo.draw path{stroke:currentColor;stroke-width:8;stroke-dasharray:1;animation:letterInk .9s cubic-bezier(.4,.1,.32,1) both}
+.logo.draw .initialR{transform-box:fill-box;transform-origin:50% 55%;animation:coinR 1.24s .54s linear both}
+.logo.draw circle{transform-box:fill-box;transform-origin:center;animation:finish .51s 1.54s both}
+@keyframes letterInk{0%{stroke-dashoffset:1;fill-opacity:0}65%{fill-opacity:.04}100%{stroke-dashoffset:0;fill-opacity:1}}
+@keyframes coinR{
+ 0%{opacity:0;transform:translate(-20%,24%) rotateY(-650deg) scale(.06)}
+ 12%{opacity:1;transform:translate(0,-6%) rotateY(-540deg) scale(.39)}
+ 26%{transform:translate(12%,-28%) rotateY(-420deg) scale(.81)}
+ 42%{transform:translate(15%,-38%) rotateY(-285deg) scale(1.06)}
+ 54%{transform:translate(13%,-35%) rotateY(-188deg) scale(1.05)}
+ 68%{transform:translate(7%,-22%) rotateY(-80deg) scale(1.02)}
+ 81%{transform:translate(0,1%) rotateY(0deg) scale(1,.97);animation-timing-function:ease-out}
+ 90%{transform:translateY(-3%) scale(1,1.01)}
+ 100%{transform:translateY(0) scale(1)}
+}
+@media(max-width:730px){header .logo svg{width:49px}}
