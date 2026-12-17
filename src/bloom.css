@@ -1,0 +1,27 @@
+.availability i{background:#13b862;box-shadow:none;animation:signal 2s ease-in-out infinite}
+@keyframes signal{0%,100%{opacity:1;box-shadow:0 0 0 0 #13b86255}55%{opacity:.62;box-shadow:0 0 0 6px #13b86200}}
+#theme{transition:background .4s,color .4s}
+#theme:hover,.bloom #theme{color:white;background:#bf341c;border-color:transparent}
+#theme svg{stroke-linejoin:round;animation:unfold .58s ease-out}
+.bloom{--paper:#fff5eb;--ink:#311814}
+.bloom body{background:var(--paper)}
+.bloom .hero{background:radial-gradient(ellipse at 85% 42%,#ff9dba66,transparent 58%),linear-gradient(transparent,#ffba7030,transparent)}
+.bloom h1,.bloom h2 em,.bloom .mast i,.bloom .issue h2{color:#a83023}
+.bloom .pill.dark,.bloom header .pill{background:linear-gradient(115deg,#a72917,#c23349);color:white}
+.bloom .social a:hover,.bloom nav a:hover,.bloom summary:hover{color:#a83023}
+.bloom #perfil,.bloom #trayectoria{background:radial-gradient(ellipse at 8% 45%,#ffa9b95c,transparent 54%)}
+.bloom #proyectos,.bloom #metodo{background:radial-gradient(ellipse at 96% 48%,#ffb55150,transparent 60%)}
+.bloom .visual,.bloom .issuePhoto{background:linear-gradient(145deg,#ffd3dd,#ffe4b3)}
+.bloom .issue .issuePhoto img{filter:none}
+.bloom .wave path{fill:var(--paper)}
+.floret{display:none}
+.bloom .floret{display:inline-block;vertical-align:middle;width:2em;height:2em;margin-right:.85em;overflow:visible;color:#ff5236;transition:transform .8s}
+.bloom section:nth-child(even) .floret{color:#f85c89}
+.bloom .label:hover .floret{transform:rotate(80deg)}
+.bloom .sprout .floret path{transform-origin:16px 16px;animation:unfold .76s cubic-bezier(.2,.85,.28,1.28) both;animation-delay:var(--lag)}
+@keyframes unfold{from{scale:.12;rotate:-60deg;opacity:0}to{scale:1;rotate:0deg;opacity:1}}
+@media(prefers-reduced-motion:reduce){.availability i,#theme svg,.bloom .sprout .floret path{animation:none}}
+html .availability i{background:#13b862;box-shadow:none}
+::view-transition-old(root){animation:none}
+::view-transition-new(root){animation:blossom .72s cubic-bezier(.25,.65,.24,1);mix-blend-mode:normal}
+@keyframes blossom{from{clip-path:circle(0 at var(--origin))}to{clip-path:circle(155vmax at var(--origin))}}
