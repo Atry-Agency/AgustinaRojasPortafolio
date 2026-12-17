@@ -1,0 +1,33 @@
+/* Anodized shell, optical finder and rear controls */
+.compact{
+ --shine:27%;
+ --steel:conic-gradient(from 12deg,#797471,#fffef7 12%,#a39c95 20%,#fff 25%,#363131 38%,#e6e1d9 51%,#fff 55%,#766e6a 68%,#c5beb4 72%,#fff 81%,#645f59 95%,#797471);
+ --key:radial-gradient(ellipse at 36% 6%,#ffffff53,transparent 31%),linear-gradient(157deg,#484342,#181719 49%,#070609 65%,#312e2f);
+ --rim:inset 0 .14cqw .16cqw #fff8,inset 0 -.22cqw .2cqw #000,0 .25cqw .25cqw #000,0 0 0 .25cqw #131012,0 0 0 .45cqw #807476,0 0 0 .7cqw #390509,0 .9cqw .24cqw #ff91855e;
+ border-radius:4.5cqw 5.5cqw 4.8cqw 4.8cqw;
+ background:linear-gradient(90deg,#260307,#7a1019 .65%,#ff9083 1.35%,#821018 2.4%,transparent 4%,transparent 94%,#38050966 96.5%,#e84d42 98.4%,#500305 99.5%,#210203),
+ linear-gradient(#290307,#ffcbbb .8%,#751011 1.5%,#f35646 3%,#981320 7%,#680b12 26%,#aa1b20 57%,#850f14 89%,#480405 96%,#d9392f 98%,#250204);
+ box-shadow:inset 0 0 .5cqw .2cqw #280105,0 .38cqw #1d0505,0 .73cqw #891913,0 1cqw #2d0203,0 1.3cqw 1cqw #32060569,0 4cqw 4cqw -2cqw #3b0d0a87,0 7cqw 9cqw -5cqw #471c1755
+}
+.compact:before{inset:1.6% 1.2%;border-radius:3.8cqw;background:linear-gradient(105deg,transparent 5%,#ffd7b522 var(--shine),transparent 88%),url("data:image/svg+xml,%3Csvg width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='.87' numOctaves='3'/%3E%3C/filter%3E%3Cpath filter='url(%23g)' opacity='.29' d='M0 0H170V170H0Z'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+.shutter{height:5%;top:-2.6cqw;right:12%;border-radius:27% 27% 4% 4%;background:repeating-linear-gradient(90deg,#0003 0 .12cqw,transparent .16cqw .39cqw),linear-gradient(90deg,#1e1715,#fff,#eee1cf 26%,#544e49,#b1aaa4 70%,#fff,#3c302d);box-shadow:inset 0 .32cqw white,inset 0 -.4cqw #171312,0 0 0 .2cqw #514640}
+.eyepiece{width:8.5%;height:auto;aspect-ratio:1;top:.85%;left:30%;border-radius:50%;background:var(--steel);box-shadow:0 0 0 .21cqw #2c0709,0 .45cqw .45cqw #1b0103}
+.eyepiece:after{content:'';position:absolute;inset:6%;border-radius:50%;background:radial-gradient(ellipse at 39% 32%,#ffffffaf,transparent 11%),radial-gradient(circle,#100813 7%,#4b3a62 17%,#101321 25%,#060407 34%,#332532 38%,#090809 49%,#302529 63%,#030202 65%);box-shadow:inset .28cqw .44cqw .38cqw #080304}
+.lamp{left:40.5%;top:7%;width:1.1%;background:radial-gradient(circle at 33% 25%,white,#a9ec77 31%,#235626 80%)}
+.grip{top:9%;right:2.7%;width:4.7%;height:24%;background:radial-gradient(ellipse at 30% 24%,#ffb29c55,transparent 50%),repeating-linear-gradient(0deg,#480307,#b3272b .33cqw,#580407 .8cqw);box-shadow:inset .25cqw .2cqw .6cqw #210204,0 .15cqw #ff887899}
+.bezel{top:16.6%;height:79%;left:4%;width:62%;border-radius:1.1cqw;box-shadow:0 0 0 .14cqw #d28c84,0 0 0 .43cqw #290306,0 .72cqw .22cqw #f686765e,inset 0 0 .38cqw #a29891}
+.lcd:after{background:linear-gradient(123deg,#fff0 2%,#fff3 var(--shine),transparent calc(var(--shine) + 2%),#fff1 79%,transparent 80%),repeating-linear-gradient(0deg,#0000000a 0 1px,transparent 1px 3px)}
+.compact>button,.dial .toggle{background:var(--key);box-shadow:var(--rim)}
+.compact>button{top:15%;width:7.8%}
+.compact .zoom{left:83%}
+.compact .dial{width:23.5%;right:5.4%;top:36%;background:radial-gradient(circle,transparent 61%,#3b3636 62%,#ddd 63%,#817573 65%,#181413 67%,#aaa 69%),repeating-radial-gradient(circle,#fff2 0 .08cqw,#0001 .1cqw .17cqw),var(--steel);box-shadow:0 0 0 .36cqw #170105,0 .7cqw .55cqw #390308,0 .9cqw .22cqw #ffac9399}
+.dial .toggle{background:radial-gradient(ellipse at 40% 8%,#ffdfc188,transparent 34%),linear-gradient(160deg,#ad2029,#51050b 68%,#981820);box-shadow:var(--rim),0 0 0 1.15cqw #322e30}
+.dial:before,.dial:after{content:'';position:absolute;width:1.6cqw;height:.36cqw;top:13%;background:#302523;box-shadow:0 .14cqw #fff9;pointer-events:none}
+.dial:after{top:85%}
+.compact .disp,.compact .caseKey{top:82%;width:10%;aspect-ratio:1.65;border-radius:6cqw;font:550 1.8cqw Geist;letter-spacing:.03em;text-shadow:0 .2cqw black}
+.disp{left:71.6%}.caseKey{left:84%}
+.cleanLCD .lcdInfo,.cleanLCD .miniFilm small{display:none}
+.screw{position:absolute;right:2%;bottom:7%;width:1.7%;aspect-ratio:1;border-radius:50%;background:linear-gradient(38deg,transparent 42%,#171315 44% 55%,transparent 57%),var(--steel);box-shadow:0 0 .14cqw .18cqw #2c0304}
+.grooves{position:absolute;top:5.3%;right:20%;width:10%;height:4%;background:repeating-linear-gradient(90deg,transparent 0 .7cqw,#4a020a .75cqw .95cqw,#fc8d775c 1cqw 1.1cqw)}
+.compact>button:enabled:active,.dial .toggle:enabled:active{box-shadow:inset 0 .5cqw .65cqw black,0 0 0 .5cqw #44040a}
+@media(max-width:800px){.compact>button:before{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(42px,12cqw);height:min(42px,12cqw)}}

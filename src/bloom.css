@@ -14,13 +14,8 @@
 .bloom .visual,.bloom .issuePhoto{background:linear-gradient(145deg,#ffd3dd,#ffe4b3)}
 .bloom .issue .issuePhoto img{filter:none}
 .bloom .wave path{fill:var(--paper)}
-.floret{display:none}
-.bloom .floret{display:inline-block;vertical-align:middle;width:2em;height:2em;margin-right:.85em;overflow:visible;color:#ff5236;transition:transform .8s}
-.bloom section:nth-child(even) .floret{color:#f85c89}
-.bloom .label:hover .floret{transform:rotate(80deg)}
-.bloom .sprout .floret path{transform-origin:16px 16px;animation:unfold .76s cubic-bezier(.2,.85,.28,1.28) both;animation-delay:var(--lag)}
 @keyframes unfold{from{scale:.12;rotate:-60deg;opacity:0}to{scale:1;rotate:0deg;opacity:1}}
-@media(prefers-reduced-motion:reduce){.availability i,#theme svg,.bloom .sprout .floret path{animation:none}}
+@media(prefers-reduced-motion:reduce){.availability i,#theme svg{animation:none}}
 html .availability i{background:#13b862;box-shadow:none}
 ::view-transition-old(root){animation:none}
 ::view-transition-new(root){animation:blossom .72s cubic-bezier(.25,.65,.24,1);mix-blend-mode:normal}
@@ -29,3 +24,22 @@ html #theme{background:linear-gradient(135deg,#ffe398,#ffb18f 48%,#ff83a9);borde
 html #theme svg{width:29px;height:29px;stroke:#fff6e3;stroke-width:.85;filter:drop-shadow(0 1px 1px #9f291837)}
 html.bloom #theme{background:white;border-color:#19191933}
 html.bloom #theme svg{stroke:#151515;fill:white;stroke-width:1.45;filter:none}
+.botanical{display:none}
+html.bloom :is(#revista,#metodo,footer){position:relative}
+html.bloom .botanical{display:block;position:absolute;pointer-events:none;width:min(5.7vw,115px);aspect-ratio:1/2;overflow:hidden;transform:translateY(-50%);opacity:.78}
+.botanical.east{right:0}
+.botanical.west{left:0}
+.botanical svg{position:absolute;width:200%;height:100%;max-width:none}
+.botanical.west svg{right:0}
+.botanical .silk,.botanical svg{scale:.01;opacity:0}
+.botanical.open svg{scale:1;opacity:1;transition:scale 1.35s cubic-bezier(.21,.74,.24,1),opacity .55s}
+.botanical.open .silk{scale:1;opacity:1;animation:petalRise 1.55s cubic-bezier(.22,.72,.24,1) var(--delay) both}
+@keyframes petalRise{from{scale:.03 .3;rotate:-32deg;opacity:0}to{scale:1;rotate:0deg;opacity:1}}
+@media(min-width:901px){.bloom .hero .botanical{width:min(12vw,225px)}}
+.bloom footer .botanical{color:#53170e!important}
+@media(max-width:900px){html.bloom .hero .botanical{width:10vw}.botanical svg{stroke-width:2.5}}
+@media(prefers-reduced-motion:reduce){.botanical.open svg,.botanical.open .silk{transition:none;animation:none}}
+.bloom #areas .areaIcon{background:color-mix(in srgb,var(--tone) 62%,#fff5eb);color:#542010}
+#areas :is(details[open],summary:is(:hover,:active,:focus-visible)) .areaIcon{background:var(--tone);color:#30160e;transform:rotate(-7deg) scale(1.1)}
+#areas summary{transition:color .38s}
+#areas details[open] summary,#areas summary:is(:hover,:focus-visible){color:#a83023}

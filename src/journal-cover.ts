@@ -1,3 +1,4 @@
+import {reel,screen} from './reel'
 import ribbon from './ribbon.svg?url'
 import './journal-cover.css'
 
@@ -24,9 +25,9 @@ export function mountCover(mag:HTMLElement,select:(i:number)=>void){
  ${entries.map(([key,brand,title,word],i)=>{
  const clip=file(key,['mp4','webm'])
  const poster=file(key,['jpg','jpeg','webp','png'])
- return `<button class="cut cut${i}" aria-label="${clip?'Reproducir video de':'Leer nota de'} ${brand}">
+ return `<button class="cut cut${i}" aria-label="${clip?'Reproducir video de':'Ver demo y nota de'} ${brand}">
  <small>0${i+1} &nbsp; / &nbsp; ${brand}</small><span>${title}<br><i>${word}</i></span>
- ${clip?`<div class="clipPreview"><video muted loop playsinline preload="metadata" ${poster?'poster="'+poster+'"':''} src="${clip}"></video><b>Ver video</b></div>`:i===1||i===2?`<div class="crop"><img src="${ribbon}" loading="lazy" alt=""></div>`:''}</button>`
+ ${clip?`<div class="clipPreview"><video muted playsinline preload="metadata" ${poster?'poster="'+poster+'"':''} src="${clip}"></video><b>Ver video</b></div>`:`<div class="clipPreview">${reel(key)}</div>`}</button>`
  }).join('')}
  </div><div class="issueLine base"><span class="barcode" aria-hidden="true"></span><span>Notas de marketing</span><button>Leer la edición</button></div>`
  mag.querySelector('.mast')!.replaceWith(cover)
@@ -34,9 +35,7 @@ export function mountCover(mag:HTMLElement,select:(i:number)=>void){
  cover.querySelectorAll<HTMLButtonElement>('.cut').forEach((button,i)=>{
   const preview=button.querySelector('video')
   const [key,name]=entries[i]
-  if(!preview){button.onclick=()=>select(i);return}
-  button.onpointerenter=e=>{if(e.pointerType==='mouse'&&!document.body.classList.contains('still'))preview.play().catch(()=>{})}
-  button.onpointerleave=()=>preview.pause()
+  if(!preview){button.onclick=()=>screen(key,name,()=>select(i));return}
   button.onclick=()=>{
    preview.pause()
    const modal=document.createElement('dialog')

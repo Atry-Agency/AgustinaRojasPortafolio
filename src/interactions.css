@@ -1,0 +1,22 @@
+html{--wash:linear-gradient(112deg,#ffb047,#ff795c 54%,#ff98ac)}
+html.bloom{--wash:linear-gradient(112deg,#ff94ae,#ffa657 51%,#ff7057)}
+body .roll,body #cases .roll{display:inline-grid;vertical-align:middle;overflow:hidden;font:inherit;letter-spacing:inherit;color:inherit;text-align:inherit;line-height:1.35}
+body .roll>span,body #cases .roll>span{display:block;font:inherit;grid-area:1/1;text-align:inherit;transition:transform .44s cubic-bezier(.22,.75,.25,1),opacity .3s}
+.roll>span+span,#cases .roll>span+span{transform:translateY(115%);opacity:0}
+:is(button,a):is(:focus-visible,:active) .roll>span:first-child{transform:translateY(-115%);opacity:0}
+:is(button,a):is(:focus-visible,:active) .roll>span+span{transform:none;opacity:1}
+body :is(.pill,.folioHead button,.folioText button,#copy,#ask,.expandNote,.caseEnd button,#suggest button,.screening button,.close,#menu,.base button,form button){transition:background-position .55s,color .32s,border-color .4s,transform .45s,box-shadow .4s}
+body :is(.pill,.folioHead button,.folioText button,#copy,#ask,.expandNote,.caseEnd button,#suggest button,.screening button,.close,#menu,.base button,form button):is(:focus-visible,:active){
+ background:var(--wash)!important;color:#211510!important;animation:inkWash .52s ease-out both}
+@keyframes inkWash{from{background-size:220% 100%;background-position:100% 50%}to{background-size:220% 100%;background-position:0% 50%}}
+@media(hover:hover){
+ :is(button,a):hover .roll>span:first-child{transform:translateY(-115%);opacity:0}
+ :is(button,a):hover .roll>span+span{transform:none;opacity:1}
+ body :is(.pill,.folioHead button,.folioText button,#copy,#ask,.expandNote,.caseEnd button,#suggest button,.screening button,.close,#menu,.base button,form button):hover{background:var(--wash)!important;color:#211510!important;animation:inkWash .52s ease-out both}
+ :is(.social a,.edge a,.caseEnd a,#heroAsk small,#filters button,.footLinks a,#footChat,.end a,#motion,.availability,.chapters button,.pages button){transition:color .35s,transform .4s,background-color .4s}
+ :is(.social a,.edge a,.caseEnd a,#filters button,#motion,.availability,.chapters button,.pages button):hover,#heroAsk:hover small{color:#ab301c}
+ .bloom :is(.social a,.edge a,.caseEnd a,#filters button,#motion,.availability):hover,.bloom #heroAsk:hover small{color:#98244b}
+ :is(.footLinks a,#footChat,.end a):hover{color:#60172a}
+ .studio:hover:after{opacity:.15}
+}
+@media(prefers-reduced-motion:reduce){body .roll>span,body #cases .roll>span{transition:none}body :is(button,a){animation-duration:.01ms!important}}

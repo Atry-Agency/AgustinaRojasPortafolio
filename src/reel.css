@@ -1,0 +1,21 @@
+.miniFilm{display:grid;position:relative;isolation:isolate;place-items:center;width:100%;height:100%;overflow:hidden;background:var(--a);color:#211614;container-type:inline-size}
+.print .miniFilm{height:auto;aspect-ratio:1}
+.miniFilm:before{content:'';position:absolute;inset:-40%;background:radial-gradient(ellipse at 35% 27%,var(--b) 12%,transparent 47%),radial-gradient(ellipse at 64% 75%,var(--b),transparent 43%);animation:swirl 9s linear infinite}
+.miniFilm strong{position:absolute;font:400 20cqw/1 Instrument;letter-spacing:-.045em;opacity:0;animation:beat 6s var(--beat) infinite}
+.miniFilm strong:nth-child(2){font-style:italic}
+.miniFilm strong:nth-child(3){font-size:16cqw}
+.miniFilm small,.cut .miniFilm small{position:absolute;bottom:8%;font:600 max(6px,4cqw) Geist;letter-spacing:.14em}
+@keyframes swirl{to{rotate:360deg}}
+@keyframes beat{0%{translate:0 45%;opacity:0}6%,27%{translate:0;opacity:1}33%,100%{translate:0 -48%;opacity:0}}
+dialog.sample{padding:0 12px;border:0;max-width:96vw;max-height:96dvh;border-radius:14px}
+.sample::backdrop{background:#100c09bc;backdrop-filter:blur(8px)}
+.sample>div{display:flex;align-items:center;justify-content:space-between;font:14px Geist}
+.sample button{color:white;margin:0;min-height:46px}
+.sample .miniFilm{width:min(80vw,39dvh);height:auto;aspect-ratio:9/16}
+.paused .miniFilm strong,.paused .miniFilm:before{animation-play-state:paused}
+
+:is(.cut,.print) .miniFilm :is(strong,small){display:none}
+:is(.cut,.print) .miniFilm:before{animation:none}
+.clipPreview:after,.print:after{content:"";position:absolute;left:50%;top:50%;translate:-50% -50%;width:clamp(26px,4vw,48px);aspect-ratio:1;border-radius:50%;background:#161413d9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M7 4Q7 2 9 3L21 11Q22 12 21 13L9 21Q7 22 7 20Z'/%3E%3C/svg%3E") center/42% no-repeat;pointer-events:none}
+.print:after{top:43%}
+.clipPreview .miniFilm:after{content:"DEMO";position:absolute;bottom:5%;font:600 max(7px,5cqw) Geist;letter-spacing:.12em}

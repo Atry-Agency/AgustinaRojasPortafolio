@@ -1,0 +1,69 @@
+#camara{display:grid;grid-template-columns:34% 59%;gap:7%;align-items:center;padding:6vw var(--pad);margin-bottom:5vw;background:radial-gradient(ellipse at 62% 30%,#fffdf9,#ede8df);color:#221b18}
+.bloom #camara{background:linear-gradient(135deg,#ffecce,#ffd4cf)}
+.cameraText h3{font:400 clamp(48px,6.3vw,106px)/.96 Instrument;letter-spacing:-.05em;margin:0}
+.cameraText p{font:400 clamp(15px,1.22vw,20px)/1.5 Geist;margin:24px 0;max-width:32em}
+.clipName{font:550 14px Geist}
+.enlarge{background:#201916;color:white;border-radius:40px;padding:14px 22px;margin-top:20px;transition:.4s}
+.enlarge:is(:hover,:focus-visible){background:#ac311d;transform:translateY(-2px)}
+.cameraFrame{container-type:inline-size;padding:5% 0;min-width:0}
+.compact{position:relative;aspect-ratio:1.7;isolation:isolate;border-radius:6cqw 5cqw 5cqw 5cqw;background:linear-gradient(90deg,#320503,#fa8068 1%,#8a190f 2%,transparent 5%,transparent 93%,#53060788 97%,#ff8068 99%,#480704),linear-gradient(#fff1d4,#a71c10 1%,#fc6348 3%,#bb2e20 9%,#89130c 60%,#be2915 91%,#6b0c06 97%,#300702);box-shadow:inset 0 0 0 .18cqw #380906,inset 0 0 .55cqw .35cqw #530700,0 .6cqw #380706,0 .95cqw .35cqw #21040099,0 3cqw 3cqw -1cqw #35100077,0 6cqw 8cqw -4cqw #440c0044}
+.compact:before,.studio:after{pointer-events:none}
+.compact:before{content:'';position:absolute;inset:2% 1%;border-radius:5cqw;box-shadow:0 .15cqw #ffac8f88,inset 0 .2cqw #32080099;background:repeating-linear-gradient(0deg,#ffffff08 0 .1cqw,transparent .12cqw .3cqw)}
+.shutter{position:absolute;top:-2.2cqw;right:11%;width:13%;height:4%;border-radius:35% 35% 0 0;background:linear-gradient(90deg,#331f19,#fdf6e9,#86776e,#ddd3c4,#473630);box-shadow:inset 0 .28cqw #fff8,0 -.2cqw #241510}
+.eyepiece,.lamp,.speaker,.grip,.bezel,.compact>button,.dial,.compact>small{position:absolute}
+.eyepiece{top:3.4%;left:29%;width:11%;height:9%;border-radius:1.3cqw;background:radial-gradient(circle at 40% 35%,#a1aaba,#212432 10%,#08090a 35%,#332c28 40%,#110e0c 49%);box-shadow:0 .14cqw #ffdacf88,0 -.25cqw .18cqw #350701,inset 0 0 0 .45cqw #211b19}
+.lamp{left:42%;top:6%;width:1.6%;aspect-ratio:1;border-radius:50%;background:#95ffac;box-shadow:0 0 1cqw #8dff98,0 0 0 .25cqw #310501}
+.speaker{left:6%;top:5%;width:11%;height:6%;background:radial-gradient(circle,#310400 25%,#ff927644 34%,transparent 40%) 0 0/1.6cqw 1.6cqw}
+.grip{right:2.3%;top:6%;width:4%;height:25%;border-radius:3cqw;background:repeating-linear-gradient(0deg,#580a06,#ec644c .38cqw,#80160e .8cqw);box-shadow:inset 0 0 1cqw #450807}
+.bezel{left:3.5%;top:14%;width:64%;height:81%;border-radius:1.8cqw;background:linear-gradient(115deg,#141416,#353333 22%,#0a0a0c 45%,#242122);box-shadow:0 0 0 .3cqw #480701,0 .46cqw .12cqw #ffad8f,inset 0 0 .28cqw .18cqw #696363}
+.bezel>i{position:absolute;bottom:.25cqw;left:0;width:100%;text-align:center;color:#e0d8ce;font:italic 2.8cqw/1 Instrument}
+.compact .lcd{position:absolute;inset:4% 3.5% 8%;background:#09090a;overflow:hidden;border-radius:.6cqw;box-shadow:0 0 .18cqw .24cqw #050505}
+.lcd video{width:100%;height:100%;object-fit:contain}
+.lcd:after{content:'';position:absolute;inset:0;background:linear-gradient(132deg,#fffeee35,transparent 43%,#fff1 44%,transparent 75%);box-shadow:inset 0 0 1.2cqw #0008}
+.lcdInfo{position:absolute;inset:6% 5% auto;display:flex;justify-content:space-between;color:white;text-shadow:0 1px 3px #0009;font:600 2cqw monospace}
+.lcdInfo i{width:4cqw;height:2cqw;border:.28cqw solid;border-radius:.4cqw;background:white;box-shadow:inset 0 0 0 .25cqw #0007}
+.compact svg{width:3.3cqw;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.playGlass{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;background:#170e0dd9;color:white;border-radius:50%;width:10cqw;aspect-ratio:1;transition:.3s}
+.playGlass svg{fill:white}
+.lcd:hover .playGlass{scale:1.07}
+.playing .playGlass,.paused .lcd .miniFilm strong,.off .lcd>*{visibility:hidden}
+.off .lamp{background:#421919;box-shadow:none}
+.compact>button,.dial,.toggle{display:grid;place-items:center;border-radius:50%;background:linear-gradient(#494342,#151110 60%,#282524);box-shadow:0 .4cqw .35cqw #210300,0 0 0 .27cqw #380304,inset 0 .24cqw .2cqw #fff7;color:white}
+.compact>button{width:9%;aspect-ratio:1;top:14%}
+.compact .power{left:71%}.compact .zoom{left:84%}
+.dial{right:4%;top:38%;width:25%;aspect-ratio:1;display:flex;justify-content:center;background:radial-gradient(circle,transparent 62%,#241a16 63%,#fffeed 66%,#483b33 69%),conic-gradient(#988c80,#fffdf2,#938274,#f6f4ea,#837569,#ede2ce,#7d736f,#fffcfa,#988c80)}
+.dial button{width:30%;height:80%;display:grid;place-items:center;color:#211915}
+.dial .toggle{width:40%;height:40%;color:white}
+.compact button:not(.lcd){transition:filter .25s,scale .18s}
+.compact button:enabled:hover{filter:brightness(1.35)}
+.compact button:not(.lcd):enabled:active{scale:.91}
+.compact>small{top:87%;right:7%;font:500 1.5cqw Geist;letter-spacing:.18em;color:#ffdccb}
+#ficha{grid-column:1/-1;display:flex;align-items:center;gap:7%;margin:56px auto 0;width:min(100%,820px);padding:4%;background:linear-gradient(120deg,#f3e6d6,#fff6e8);box-shadow:0 8px 24px #53230712;border:1px solid #4c190916}
+.portraitPrint{position:relative;width:34%;background:white;padding:1.5%;rotate:-5deg;box-shadow:0 6px 13px #40200029;transition:.55s}
+.portraitPrint:after{content:'';position:absolute;top:-8%;right:14%;width:9%;height:31%;border:3px solid #9c9992;border-radius:30px;box-shadow:1px 1px 2px #0004,inset 1px 1px 2px #0003}
+.portraitPrint:hover{rotate:0deg;scale:1.04}
+.portraitPrint img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#ffd4b1}
+.portraitPrint i{display:block;text-align:center;font:italic clamp(24px,2.4vw,44px) Instrument}
+.bioFile{flex:1}.bioFile small{letter-spacing:.14em;text-transform:uppercase}
+.bioFile dl{display:grid;grid-template-columns:auto 1fr;column-gap:5%;align-items:baseline;margin:18px 0 0}
+.bioFile dt{font:500 13px Geist}.bioFile dd{margin:0;padding:8px 0;border-bottom:1px solid #44231140;font:italic clamp(22px,2vw,34px) Instrument}
+@media(max-width:800px){#camara{grid-template-columns:100%;gap:20px;padding:60px var(--pad)}.cameraFrame{margin-bottom:20px}.cameraText h3{font-size:12vw}.cameraText p{margin:15px 0}.enlarge{font-size:14px;padding:10px 18px}.compact>button:before,.dial button:before{content:'';position:absolute;width:42px;height:44px}.dial button{position:relative}}
+@media(max-width:580px){#ficha{display:block;padding:8%}.portraitPrint{width:62%;margin:0 auto 28px;padding:4%}.bioFile dl{display:block}.bioFile dt{margin-top:14px}.bioFile dd{padding-top:2px}}
+.studio{aspect-ratio:1.22;background:radial-gradient(ellipse at 25% 5%,#fff7e8,#e7d9c4);filter:grayscale(.95)}
+.studio:has(button:focus-visible){filter:none}
+.studio .dossier{z-index:1;top:20%;height:65%;left:22%;display:flex;flex-direction:column;align-items:start}
+.studio .dossier strong{max-width:35cqw;font-size:6cqw}
+.studio .print{z-index:3;right:9%;top:39%;width:31%}
+.studio .stub{z-index:2;bottom:17%;left:6%;font-size:2cqw;padding:2cqw}
+.studio .proof,.chips,.tape{position:absolute;pointer-events:none;box-shadow:0 .6cqw 1cqw #25170533}
+.proof{left:1%;top:7%;width:31%;rotate:-15deg;background:white;padding:2cqw;color:#311810}
+.proof img{width:100%;height:33cqw;object-fit:cover;background:#ffdeb0}
+.proof b{font:500 1.8cqw Geist}
+.chips{right:7%;top:8%;width:22%;padding:1cqw;background:white;rotate:14deg}
+.chips b{display:block;height:8cqw;background:var(--folder)}
+.chips b:nth-child(2){background:#ff9761}.chips b:last-child{background:#ffc1cb}
+.tape{bottom:5%;right:14%;background:#fff3c9cc;padding:.5cqw 4cqw;rotate:-6deg;font:italic 4cqw Instrument;color:#552012}
+.studio .dossier:hover,.studio .print:hover,.studio .stub:hover,.studio button:focus-visible{translate:0 -2cqw;box-shadow:0 2cqw 4cqw #31200d45}
+.studio button{transition:translate .4s,box-shadow .4s,transform .55s}
+.studio .print svg{pointer-events:none}
+.studio:after{z-index:4}

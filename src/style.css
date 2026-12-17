@@ -207,7 +207,7 @@ aside form button svg{width:17px}
 body:has(aside:not([hidden])) #heroAsk{opacity:0;pointer-events:none}
 #areas summary{display:flex;align-items:center;gap:14px}
 #areas .icon{margin-left:auto;flex:none}
-.areaIcon{width:34px;height:34px;padding:6px;border-radius:11px;background:#eeede9;transition:.5s;flex:none}
+.areaIcon{width:34px;height:34px;padding:6px;border-radius:11px;background:transparent;transition:.5s;flex:none}
 details[open] .areaIcon,summary:hover .areaIcon{background:var(--tone);transform:rotate(-8deg) scale(1.12)}
 details[open] p{margin-left:48px;animation:lift .5s both}
 @keyframes lift{from{opacity:0;transform:translateY(14px);clip-path:inset(0 0 100%)}to{opacity:1;transform:none;clip-path:inset(0)}}

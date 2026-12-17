@@ -27,3 +27,6 @@ document.querySelectorAll<HTMLDetailsElement>('#areas details').forEach((d,i)=>{
 import './header'
 document.addEventListener('click',e=>{if(!(e.target as Element).closest('#nav,#menu'))openNav(false)})
 import './editorial'
+import './archive'
+import './interactions'
+import './studio'
