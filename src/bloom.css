@@ -25,3 +25,7 @@ html .availability i{background:#13b862;box-shadow:none}
 ::view-transition-old(root){animation:none}
 ::view-transition-new(root){animation:blossom .72s cubic-bezier(.25,.65,.24,1);mix-blend-mode:normal}
 @keyframes blossom{from{clip-path:circle(0 at var(--origin))}to{clip-path:circle(155vmax at var(--origin))}}
+html #theme{background:linear-gradient(135deg,#ffe398,#ffb18f 48%,#ff83a9);border:1px solid #fe845e66;box-shadow:inset 0 1px 2px #ffffff87}
+html #theme svg{width:29px;height:29px;stroke:#fff6e3;stroke-width:.85;filter:drop-shadow(0 1px 1px #9f291837)}
+html.bloom #theme{background:white;border-color:#19191933}
+html.bloom #theme svg{stroke:#151515;fill:white;stroke-width:1.45;filter:none}

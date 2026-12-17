@@ -5,10 +5,11 @@ const root=document.documentElement
 import './bloom.css'
 const petals=(count:number)=>Array.from({length:count},(_,i)=>
  `<path style="--lag:${i*32}ms" transform="rotate(${360*i/count} 16 16)" d="M16 12C5 0 27 0 16 12Z"/>`).join('')
-const bud='<path d="M16 20C10 20 6 15 6 7Q12 7 16 13Q20 7 26 7C26 15 22 20 16 20ZM16 20V29M16 27Q9 27 7 22Q13 22 16 27ZM11 8L16 3L21 8"/>'
+const jasmine=Array.from({length:5},(_,i)=>`<path transform="rotate(${i*72} 16 16)" d="M16 17C9 13 10 6 17 1.5C18 6 25 9 16 17Z"/>`).join('')+'<circle cx="16" cy="16" r="2.5"/>'
+const summer=['#ff4823','#ff7e2e','#ffaf37','#ff5839','#ff3873','#ff6692','#ff9264','#ff394d'].map((color,i)=>`<ellipse transform="rotate(${i*45} 16 16)" cx="16" cy="8" rx="4" ry="7" fill="${color}"/>`).join('')+'<circle cx="16" cy="16" r="4.6" fill="#ffdf73"/>'
 function switchTo(on:boolean){
  root.classList.toggle('bloom',on)
- theme.innerHTML=`<svg aria-hidden="true" viewBox="0 0 32 32">${on?bud:petals(7)+'<circle cx="16" cy="16" r="4"/>'}</svg>`
+ theme.innerHTML=`<svg aria-hidden="true" viewBox="0 0 32 32">${on?jasmine:summer}</svg>`
  theme.title=on?'Volver al estilo original':'Activar modo floral'
  theme.setAttribute('aria-label',theme.title)
  document.querySelector('meta[name="theme-color"]')!.setAttribute('content',on?'#fff5eb':'#faf9f6')
